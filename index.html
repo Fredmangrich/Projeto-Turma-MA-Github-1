@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog: Empatia e Cooperação</title>
+    
+    <style>
+        /* Estilos básicos globais */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* Container Principal em Layout Mosaico (Bento Grid / Layout Revista) */
+        .layout-feed {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+
+        /* Estilo base dos Cards */
+        .card-item {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-item h2 {
+            color: #2c3e50;
+            font-size: 1.3rem;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .card-item p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+
+        .post-image {
+            width: 100%;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        /* Card em Destaque (Primeiro Bloco ocupa 2 linhas na coluna esquerda) */
+        .layout-feed article:nth-child(1) {
+            grid-row: span 2;
+        }
+
+        .layout-feed article:nth-child(1) .post-image {
+            height: 280px;
+        }
+
+        /* Cards Secundários */
+        .layout-feed article:not(:nth-child(1)) .post-image {
+            height: 140px;
+        }
+
+        /* Empurra o rodapé/botão para a base do card */
+        .card-item footer {
+            margin-top: auto;
+        }
+
+        /* Estilo do Botão */
+        .btn-leia-mais {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s;
+            text-align: center;
+            width: 100%;
+        }
+
+        .btn-leia-mais:hover,
+        .btn-leia-mais:focus {
+            background-color: #2980b9;
+            outline: 2px solid #1c5980;
+        }
+
+        /* Responsividade para Tablet (Grade 2x2) */
+        @media (max-width: 900px) {
+            .layout-feed {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .layout-feed article:nth-child(1) {
+                grid-row: span 1;
+            }
+
+            .layout-feed article:nth-child(1) .post-image,
+            .layout-feed article:not(:nth-child(1)) .post-image {
+                height: 180px;
+            }
+        }
+
+        /* Responsividade para Celular (Empilha todos em coluna única) */
+        @media (max-width: 600px) {
+            .layout-feed {
+                grid-template-columns: 1fr;
+            }
+
+            .post-image {
+                height: 200px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout-feed">
+        
+        <!-- Bloco 1 (Destaque Principal no Mosaico) -->
+        <article class="card-item">
+            <img class="post-image" 
+                 src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=80" 
+                 alt="Pessoas unindo as mãos em sinal de cooperação">
+            <div>
+                <h2>A Força da Empatia e Cooperação em Tempos Modernos</h2>
+                <p>
+                    Viver em sociedade exige mais do que apenas coexistir; demanda a habilidade de se colocar no lugar do outro e trabalhar em conjunto por um bem maior.
+                </p>
+            </div>
+            <footer>
+                <button class="btn-leia-mais" type="button" onclick="alert('Obrigado pelo interesse! Em breve o artigo completo estará disponível.')">
+                    Leia Mais
+                </button>
+            </footer>
+        </article>
+
+        <!-- Bloco 2 -->
+        <article class="card-item">
+            <img class="post-image" 
+                 src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" 
+                 alt="Amigos sorrindo e conversando juntos">
+            <div>
+                <h2>Conexões Humanas no Mundo Digital</h2>
+                <p>
+                    Como manter relacionamentos genuínos e a escuta ativa em uma era dominada por telas e interações superficiais.
+                </p>
+            </div>
+            <footer>
+                <button class="btn-leia-mais" type="button" onclick="alert('Obrigado pelo interesse! Em breve o artigo completo estará disponível.')">
+                    Leia Mais
+                </button>
+            </footer>
+        </article>
+
+        <!-- Bloco 3 -->
+        <article class="card-item">
+            <img class="post-image" 
+                 src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" 
+                 alt="Grupo de pessoas trabalhando juntos em uma mesa">
+            <div>
+                <h2>O Impacto das Ações Coletivas</h2>
+                <p>
+                    Quando unimos forças em causas comunitárias, pequenos gestos individuais geram transformações sociais extraordinárias.
+                </p>
+            </div>
+            <footer>
+                <button class="btn-leia-mais" type="button" onclick="alert('Obrigado pelo interesse! Em breve o artigo completo estará disponível.')">
+                    Leia Mais
+                </button>
+            </footer>
+        </article>
+
+        <!-- Bloco 4 -->
+        <article class="card-item">
+            <img class="post-image" 
+                 src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=800&q=80" 
+                 alt="Pessoas caminhando juntas em uma praça urbana">
+            <div>
+                <h2>Construindo Cidades Mais Acolhedoras</h2>
+                <p>
+                    Desenvolver espaços urbanos focados na convivência, acessibilidade e respeito mútuo para as próximas gerações.
+                </p>
+            </div>
+            <footer>
+                <button class="btn-leia-mais" type="button" onclick="alert('Obrigado pelo interesse! Em breve o artigo completo estará disponível.')">
+                    Leia Mais
+                </button>
+            </footer>
+        </article>
+
+    </main>
+
+</body>
+</html>
